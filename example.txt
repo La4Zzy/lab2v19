@@ -1,0 +1,6 @@
+Путь к журналу: C:\Logs\log.txt
+Файл с пробелами: "D:\Мои документы\отчёт.txt"
+Сетевой путь: \\server\share\backup.json
+E:\Program Files\example.txt
+Относительный путь: Documents\draft.txt
+Некорректный путь: C:\Temp\NUL.txt
